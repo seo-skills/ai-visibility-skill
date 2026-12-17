@@ -1,0 +1,24 @@
+{
+  "name": "ai-visibility",
+  "description": "Measure how often ChatGPT, Google AI Mode and Gemini name a brand, which sources they read, how they describe it, and which questions competitors win.",
+  "version": "0.1.0",
+  "author": {
+    "name": "SEOmator",
+    "url": "https://seomator.com"
+  },
+  "homepage": "https://github.com/seo-skills/ai-visibility-skill",
+  "repository": "https://github.com/seo-skills/ai-visibility-skill",
+  "license": "MIT",
+  "keywords": [
+    "geo",
+    "ai-search",
+    "ai-visibility",
+    "chatgpt",
+    "gemini",
+    "ai-overviews",
+    "mcp"
+  ],
+  "skills": [
+    "./skills/ai-visibility"
+  ]
+}
